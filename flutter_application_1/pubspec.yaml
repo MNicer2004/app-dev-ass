@@ -1,0 +1,27 @@
+name: move_image_app
+description: A Flutter app that moves an image manually without Animated widgets.
+publish_to: 'none' # remove this line if you want to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # add any extra packages you need here
+  # e.g. provider: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/akaza.webp
+    - images/zZz.png
+    - images/infinitycastle.jpg
